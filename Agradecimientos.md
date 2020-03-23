@@ -1,0 +1,1 @@
+Agradecemos a la Universidad del País Vasco por permitirnos desarrollar este proyecto, y por facilitarnos herramientas con las cuáles ha sido mas sencillo el desarrollo de dicho proyecto. Agradecemos también especialmente al tutor y y profesor de la asignatura en la cual tenemos que presentar este trabajo: Josu Goikoetxea Salutregi.
