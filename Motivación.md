@@ -1,0 +1,3 @@
+En este proyecto colaborativo desarrollaremos una aplicación software con el fin de crearuna red social para compartir archivos multimedia. Su principal funcionalidad consiste enser un repositorio de fotos, en el que el usuario puede almacenar sus propios archivos yponerles comentarios, cambiarle sus datos, etc. También, tendrá la opción de subir las fotosa la plataforma que selecciona (Flickr, GooglePhotos, Instagram....)
+
+Nuestra aplicación, tendrá un gestor de cuentas, por lo que cada usuario tendrá su correoy contraseña, con la que podrá acceder a sus fotos. Añadiremos un administrador que va atener todos los privilegios para poder gestionar todo lo que suceda en la aplicación
